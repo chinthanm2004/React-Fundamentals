@@ -1,0 +1,12 @@
+{
+  "terminal.integrated.profiles.windows": {
+    "Portable Node": {
+      "path": "cmd.exe",
+      "args": [
+        "/k",
+        "set PATH=${workspaceFolder}\\node-bin;%PATH% && echo --- Angular Dev Environment --- && node -v"
+      ]
+    }
+  },
+  "terminal.integrated.defaultProfile.windows": "Portable Node"
+}
